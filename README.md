@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=210&section=header&text=Mostafa%20Elsonny&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Front-End%20Engineer%20%E2%80%A2%20React%20%26%20TypeScript%20%E2%80%A2%20Full-Stack%20Web%20Architecture&descAlignY=63&descSize=17&animation=fadeIn" width="100%" alt="Mostafa Elsonny Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=210&section=header&text=Mostafa%20Elsonny&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Front-End%20Engineer%20%7C%20React%20%2B%20TypeScript%20%7C%20Full-Stack%20Web%20Architecture&descAlignY=63&descSize=17&animation=fadeIn" width="100%" alt="Mostafa Elsonny Banner" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://mostafa-elsonny-portfolio.vercel.app">
@@ -109,8 +109,13 @@ I'm **Mostafa Amin Ahmed Emam (`Mostafa Elsonny`)** — a **Front-End Engineer**
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=mostafaelsonny&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=6366F1&text_color=E2E8F0&count_private=true" alt="Mostafa Elsonny GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafaelsonny&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Mostafa Elsonny Top Languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mostafaelsonny&theme=tokyonight" alt="Mostafa Elsonny Profile Details" />
+</p>
+
+<p>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mostafaelsonny&theme=tokyonight" alt="Mostafa Elsonny GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mostafaelsonny&theme=tokyonight" alt="Mostafa Elsonny Top Languages by Repo" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mostafaelsonny&theme=tokyonight" alt="Mostafa Elsonny Top Languages by Commit" />
 </p>
 
 <p>
