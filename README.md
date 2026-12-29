@@ -12,7 +12,7 @@
 
 <!-- Primary Links -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-mostafa--elsonny--portfolio.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://mostafa-elsonny-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mostafa_Elsonny-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-elsonny-4115ba404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mostafa_Elsonny-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-elsonny)
 [![Email](https://img.shields.io/badge/Email-elsonnymostafa231%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elsonnymostafa231@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=mostafaelsonny&label=Profile%20Views&color=2563EB&style=for-the-badge)
 
@@ -142,7 +142,7 @@ I'm **Mostafa Amin Ahmed Emam (`Mostafa Elsonny`)** — a **Front-End Engineer**
 ### Let's Build Something Exceptional
 
 [![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://mostafa-elsonny-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-elsonny-4115ba404)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-elsonny)
 [![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elsonnymostafa231@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0B1120&height=110&section=footer" width="100%" alt="Footer Wave" />
